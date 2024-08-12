@@ -34,7 +34,7 @@ jobs:
         run: |
           echo "Copying files..."
           cp -r docs/* iudx-acl-apd.wiki/
-          ls -la wiki  # List files to verify copying
+          ls -la iudx-acl-apd.wiki  # List files to verify copying
 
       - name: Update Home
         run: |

@@ -1,2 +1,13 @@
 # Sidebar
 * [Home](Introduction.md)
+* [Configurations](Configurations)
+* [FAQ](FAQ)
+* [Introduction](Introduction)
+* [SETUP-and-Installation](SETUP-and-Installation)
+* [acl-apd-architecture](acl-apd-architecture)
+* [acl-apd-overview](acl-apd-overview)
+* [acl-apd-solution-architecture](acl-apd-solution-architecture)
+* [apidoc](apidoc)
+* [iudx](iudx)
+* [openapi](openapi)
+* [users-and-roles](users-and-roles)

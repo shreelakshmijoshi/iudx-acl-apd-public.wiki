@@ -30,23 +30,24 @@ The features of the DX ACL APD is as follows:
 
 # Explanation
 ## Understanding ACL APD
-The section available [here](./02-Solution-Architecture.md) explains the components/services used in implementing the ACL-APD server.
+- The section available [here](./02-Solution-Architecture) explains the components/services used in implementing the ACL-APD server
+- To try out the APIs, import the API collection, postman collection in postman
+- Reference : [postman-collection](src/main/resources/IUDX-ACL-APD.postman_collection.json), [postman-environment](src/main/resources/IUDX ACL-APD.postman_environment.json)
 
 # How To Guide
 ## Setup and Installation
-Setup and Installation guide is available [here](./05-SETUP-and-Installation.md)
+Setup and Installation guide is available [here](./05-SETUP-and-Installation)
 
 # Tutorial
 ## Tutorials and Explanations
--> Provide the link here #TODO
--> Flows and sequence #TODO
+- Videos are available [here](./06-Tutorials)
 
 # Reference
 ## API Docs
 API docs are available [here](https://acl-apd.iudx.org.in/apis)
 
 ## FAQ
-FAQs are available [here](06-FAQ.md)
+FAQs are available [here](07-FAQ)
 
 ## Contributing
 Please find information about contributing [here](https://github.com/datakaveri/iudx-acl-apd/blob/main/CONTRIBUTING.md)

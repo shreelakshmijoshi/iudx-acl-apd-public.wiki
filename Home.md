@@ -33,7 +33,7 @@ The features of the DX ACL APD is as follows:
 ## Understanding ACL APD
 - The section available [here](./02-Solution-Architecture) explains the components/services used in implementing the ACL-APD server
 - To try out the APIs, import the API collection, postman environment files in postman
-- Reference : [postman-collection](srd/main/docs/resources/DX-ACL-APD.postman_collection.json), [postman-environment](srd/main/docs/resources/DX-ACL-APD.postman_collection.json)
+- Reference : [postman-collection](srd/main/docs/resources/DX-ACL-APD.postman_collection.json), [postman-environment](srd/main/docs/resources/DX-ACL-APD.postman_environment.json)
 
 
 
@@ -61,11 +61,4 @@ API docs are available [here](https://redocly.github.io/redoc/?url=https://raw.g
 ## FAQ
 FAQs are available [here](07-FAQ)
 
-## Contributing
-Please find the information about contributing [here](https://github.com/datakaveri/dx-acl-apd/blod/main/docs/CONTRIBUTING.md)
 
-## License
-[View License](./LICENSE)
-
-## Code of Conduct
-Please find the code of conduct [here](https://github.com/datakaveri/dx-acl-apd/blod/main/docs/CODE_OF_CONDUCT.md)

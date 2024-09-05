@@ -33,7 +33,7 @@ The features of the DX ACL APD is as follows:
 ## Understanding ACL APD
 - The section available [here](./02-Solution-Architecture) explains the components/services used in implementing the ACL-APD server
 - To try out the APIs, import the API collection, postman environment files in postman
-- Reference : [postman-collection](src/main/resources/DX-ACL-APD.postman_collection.json), [postman-environment](src/main/resources/DX-ACL-APD.postman_collection.json)
+- Reference : [postman-collection](sr./main//docs/resources/DX-ACL-APD.postman_collection.json), [postman-environment](sr./main//docs/resources/DX-ACL-APD.postman_collection.json)
 
 
 
@@ -56,16 +56,16 @@ How to get access token
 
 # Reference
 ## API Docs
-API docs are available [here](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/datakaveri/dx-acl-apd/mai./openapi.yaml)
+API docs are available [here](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/datakaveri/dx-acl-ap./main//docs/openapi.yaml)
 
 ## FAQ
 FAQs are available [here](07-FAQ)
 
 ## Contributing
-Please find the information about contributing [here](https://github.com/datakaveri/dx-acl-apd/blob/main/CONTRIBUTING.md)
+Please find the information about contributing [here](https://github.com/datakaveri/dx-acl-apd/blo./main//docs/CONTRIBUTING.md)
 
 ## License
 [View License](./LICENSE)
 
 ## Code of Conduct
-Please find the code of conduct [here](https://github.com/datakaveri/dx-acl-apd/blob/main/CODE_OF_CONDUCT.md)
+Please find the code of conduct [here](https://github.com/datakaveri/dx-acl-apd/blo./main//docs/CODE_OF_CONDUCT.md)

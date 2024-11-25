@@ -1,5 +1,5 @@
 <p align="center">
-<img src="cdpg.png" width="300">
+<img src="./docs/cdpg.png" width="300">
 </p>
 
 **Thanks for reporting the vulnerability issue**! :vulcan_salute:
@@ -9,7 +9,7 @@ by adding the following content in the email:
 
 ```
 From: <email-ID>
-To: DX Admin <admin@iudx.org.in>, DX Support <support@iudx.org.in>
+To: DX Admin <admin@iudx.org.in>, DX Support <support@datakaveri.org>
 Subject: Vulnerability report
 Attachement: <screenshots, reports, videos, etc., > 
 Body:

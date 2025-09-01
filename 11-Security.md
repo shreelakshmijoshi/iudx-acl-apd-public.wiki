@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./docs/cdpg.png" width="300">
+<img src="cdpg.png" width="300">
 </p>
 
 **Thanks for reporting the vulnerability issue**! :vulcan_salute:
